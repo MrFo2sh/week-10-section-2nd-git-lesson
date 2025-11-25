@@ -10,6 +10,14 @@ public class Program {
 		c1.setYear(2020);
 		c1.setBrand("Toyota");
 
+		
+		Vehicle c2 = new Car();
+
+		c2.setYear(2020);
+		c2.setBrand("Toyota");
+
+		
+
 		Vehicle m1 = new Motorcycle();
 
 		m1.setYear(2020);
@@ -33,6 +41,7 @@ public class Program {
 		list.add(m1);
 		list.add(v1);
 		list.add(b1);
+		list.add(c2);
 
 //		for (int i = 0; i < list.size(); i++) {
 //			list.get(i).start();
